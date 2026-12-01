@@ -44,6 +44,10 @@
     <button data-mode="ust">Üst kat</button>
     <button data-mode="tum">Kapalı</button>
   </div>
+  <h2>Gezinti</h2>
+  <div class="row">
+    <button id="bWalk">Evin içinde yürü (W A S D)</button>
+  </div>
   <div class="row col" style="margin-top:5px"><button id="bCtx">Apartman ve sokağı göster</button></div>
   <h2>Kamera</h2>
   <div class="row col" id="views"></div>
@@ -148,7 +152,7 @@
 </div>
 <script>
 (() => {
-  const SLOTS = [{"s": "EH9eisJx/6KBjF1JPaqgXQ==", "i": "mFL6GCGr7iC7eeq1", "w": "Cl9KsPONUFge0nVHhy0vniDMy5CzaIBeDYuwdboTaDwCps6CPnNcwkWAuiXestIQ"}, {"s": "LP0r+oOqyfXr5MmUB8hzVQ==", "i": "nUCVlx4kgzj5XJn3", "w": "WIRzoV+oPQf+X/7pUqpYfkzVtpjCx9xMW/ptCwdWKu5Hcomf97wPW1dd4dU7uja/"}], IV = "UhWAAAPVImtMuq6l", ITER = 300000;
+  const SLOTS = [{"s": "tRFbmXSLVTlyCStN2pWySw==", "i": "GQEOc4nDJQHKI7w+", "w": "tntfCoEPKVJAF5nF8oLS4fcAByWoNrSu4+r0VBpS3kCJ2lk8MNl2CwE4K3ibB4Zk"}, {"s": "cwQ7IIP8Pp31G142vJ3gzA==", "i": "4IRhtYeig/tfPvJt", "w": "Cgh164zZks/BYmJUSx4rNBq04HgN9JfvxDGs0azCwXqh2Uxpa7TzSUKKEubIMEtJ"}], IV = "v5rakGYDVJdcxSyB", ITER = 300000;
   const dec = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const msg = document.getElementById('lockMsg'), inp = document.getElementById('lockCode');
   document.getElementById('ui').style.display = 'none';
