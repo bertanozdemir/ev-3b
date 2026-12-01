@@ -63,6 +63,10 @@
   <div class="row">
     <button data-desk="acikgri">Açık gri</button><button data-desk="gri">Gri</button><button data-desk="antrasit">Antrasit</button><button data-desk="beyaz">Beyaz</button><button data-desk="mese" class="on">Meşe</button>
   </div>
+  <h2>Kış bahçesi yerleşimi</h2>
+  <div class="row">
+    <button data-st="terasYeni">Yeni yerleşim (kroki)</button>
+  </div>
   <h2>Ölçüler</h2>
   <div class="row">
     <button data-st="olcu">Ölçüleri göster</button>
@@ -136,7 +140,7 @@
 </div>
 <script>
 (() => {
-  const SLOTS = [{"s": "y8tFhIzTJ06+lDXh0j3SWg==", "i": "sThDvHskJmfRL0/H", "w": "qRGpjmknCmemS22psk35ZTsgtGc7TOi1Jumm4kIfhvDgY4TGszCzziVKhm7bZg7M"}, {"s": "cb8pJN04eKYOKymDudEdGg==", "i": "5Og+u9Vy9kY/SZea", "w": "pxUnmIV6/iESLQV/opfp6wJOlEQn1pgejX+e8alNqrX+ZYt5REsborl4HRfR1h49"}], IV = "NgNfM4bhNpzaPmHk", ITER = 300000;
+  const SLOTS = [{"s": "mJXPwY4rxcKrS50/DJifZQ==", "i": "Pp1YyY6fJN3vcFU7", "w": "Jp5ihJk5zf8xxrwWLl87tEY4f+QOCb4rtoWRAT4tgraL3OYJSCjiB7AGVf+IVTdG"}, {"s": "WXyPH2xt1xKC/iRjaHPI1Q==", "i": "PtaSpw0p9mfWKRMP", "w": "RpAnnzXXMHqpUsN9y5LEtxCCdMaSd3bawq1ZUZggwRYmvKSOfFxv04I5dsb4rQp9"}], IV = "CZhTy1gI8tBpvUwI", ITER = 300000;
   const dec = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const msg = document.getElementById('lockMsg'), inp = document.getElementById('lockCode');
   document.getElementById('ui').style.display = 'none';
