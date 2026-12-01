@@ -67,6 +67,14 @@
   <div class="row">
     <button data-st="terasYeni">Yeni yerleşim (kroki)</button>
   </div>
+  <h2>Yeni yerleşim: masa ve DJ booth rengi</h2>
+  <div class="row">
+    <button data-desk2="siyah" class="on">Siyah</button><button data-desk2="antrasit">Antrasit</button><button data-desk2="gri">Gri</button><button data-desk2="acikgri">Açık gri</button><button data-desk2="beyaz">Beyaz</button><button data-desk2="mese">Meşe</button>
+  </div>
+  <h2>Merdiven ve bar</h2>
+  <div class="row">
+    <button data-st="merdivenB">Merdiven: altı boş, tek kirişli</button><button data-st="barGoster" class="on">Mini bar</button>
+  </div>
   <h2>Ölçüler</h2>
   <div class="row">
     <button data-st="olcu">Ölçüleri göster</button>
@@ -140,7 +148,7 @@
 </div>
 <script>
 (() => {
-  const SLOTS = [{"s": "exi+CdjuCSGD5nBlpsKOvA==", "i": "riVP/c5e9kEcjFlG", "w": "cv5L3PKK0efQstbOscutWUaE/VqOn6QHjrFwEn6Z4YyKQW+AmWf2ZvBzkUadKBVS"}, {"s": "gqok+Ks7qO7HQqO7qTmBYw==", "i": "6pqex0+Ku9RsnDRF", "w": "T0RZTKUB41KV5M/xqOnVRV82LgZ895N+y8jIgACvA0/zTpcqm+i/53bhmdIEeKNG"}], IV = "Bj826drUP2olpiMx", ITER = 300000;
+  const SLOTS = [{"s": "e024iXQ7oydHIzAzpTMKBg==", "i": "yV2C/HLokc6/sXVh", "w": "WjTjUWLUPXriZXOJspktHVxEIDslH4jmmQvZVEO9HTVPOhCgXldCAXTPKakqdXuF"}, {"s": "oeNWqngQUJTdj8jtQnUQ1A==", "i": "Xzv0/awrwdPlgouw", "w": "PMJ7v8oFJf1OwtbqJDXlW84B3QwkFLEBikJl+fq+J0otMz9n99jwh5aNzX/vgs6v"}], IV = "EChuNlnTLtea/xbv", ITER = 300000;
   const dec = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const msg = document.getElementById('lockMsg'), inp = document.getElementById('lockCode');
   document.getElementById('ui').style.display = 'none';
